@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!--====== Required meta tags ======-->
+    <meta charset="utf-8" />
+    <meta name="description" content="" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!--====== Title ======-->
+    <title>Malay Damania - What I Offer</title>
+    <!--====== Favicon Icon ======-->
+    <link rel="shortcut icon" href="assets/images/favicon.png" type="image/x-icon">
+    <!--====== Google Fonts ======-->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;500;600;700&family=Oswald:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!--====== Flaticon ======-->
+    <link rel="stylesheet" href="assets/css/flaticon.min.css">
+    <!--====== Font Awesome ======-->
+    <link rel="stylesheet" href="assets/css/font-awesome-5.9.0.min.css">
+    <!--====== Bootstrap ======-->
+    <link rel="stylesheet" href="assets/css/bootstrap-4.5.3.min.css">
+    <!--====== Magnific Popup ======-->
+    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
+    <!--====== Nice Select ======-->
+    <link rel="stylesheet" href="assets/css/nice-select.min.css">
+    <!--====== jQuery UI ======-->
+    <link rel="stylesheet" href="assets/css/jquery-ui.min.css">
+    <!--====== Animate ======-->
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <!--====== Slick ======-->
+    <link rel="stylesheet" href="assets/css/slick.min.css">
+    <!--====== Main Style ======-->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        /* Mobile Responsive Styles for What I Offer Page */
+        @media (max-width: 768px) {
+            section {
+                padding: 40px 15px !important;
+            }
+            
+            h1 {
+                font-size: 1.5rem !important;
+            }
+            
+            p {
+                font-size: 0.95rem !important;
+            }
+            
+            /* Search Bar */
+            input[type="text"] {
+                padding: 14px 50px 14px 20px !important;
+                font-size: 14px !important;
+            }
+            
+            /* Course Count and Buttons */
+            .course-count-section {
+                flex-direction: column;
+                align-items: flex-start !important;
+            }
+            
+            /* Grid View Buttons */
+            button {
+                padding: 8px 15px !important;
+                font-size: 14px !important;
+            }
+            
+            /* Course Grid - Switch to 1 column on mobile */
+            .course-grid-3,
+            .course-grid-2 {
+                grid-template-columns: 1fr !important;
+                gap: 20px !important;
+            }
+            
+            /* Course Cards */
+            .course-card {
+                margin-bottom: 20px;
+            }
+            
+            .course-card img {
+                max-width: 100%;
+                height: auto;
+            }
+            
+            .course-card h3 {
+                font-size: 1.1rem !important;
+            }
+            
+            .course-card p {
+                font-size: 0.9rem !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            section {
+                padding: 30px 10px !important;
+            }
+            
+            h1 {
+                font-size: 1.3rem !important;
+            }
+            
+            p {
+                font-size: 0.85rem !important;
+            }
+            
+            input[type="text"] {
+                padding: 12px 45px 12px 18px !important;
+                font-size: 13px !important;
+            }
+            
+            button {
+                padding: 7px 12px !important;
+                font-size: 13px !important;
+            }
+            
+            .course-grid-3,
+            .course-grid-2 {
+                gap: 15px !important;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="page-wrapper">
+
+        <!-- Preloader -->
+        <!-- <div class="preloader"></div> -->
+
+<!-- Header Section -->
+<header style="width:100%; background-color:#fff; box-shadow:0 2px 6px rgba(0,0,0,0.1); position:relative; z-index:1000; font-family:'Poppins', sans-serif;">
+  <div style="max-width:1200px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; padding:5px 20px; position:relative;">
+
+    <!-- Logo -->
+    <div style="flex:0 0 auto; display:flex; align-items:center;">
+      <a href="index.html" style="display:inline-block;">
+        <img id="logoImg" src="assets/images/logo-new.png" alt="Malay Damania Logo" title="Malay Damania Logo"
+             style="height:95px; width:auto; object-fit:contain; border:none; background:transparent; transition:0.3s;">
+      </a>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav id="desktopNav" style="flex:1; text-align:center;">
+      <ul style="list-style:none; margin:0; padding:0; display:inline-flex; align-items:center; gap:50px;">
+        <li>
+          <a href="about.html"
+             style="text-decoration:none; color:#111; font-weight:600; font-size:16px; position:relative; padding-bottom:4px; transition:0.3s;"
+             onmouseover="this.style.color='#00796b'; this.style.borderBottom='2px solid #00796b';"
+             onmouseout="this.style.color='#111'; this.style.borderBottom='2px solid transparent';">
+             Who Am I
+          </a>
+        </li>
+        <li>
+          <a href="course-grid.html"
+             style="text-decoration:none; color:#111; font-weight:600; font-size:16px; position:relative; padding-bottom:4px; transition:0.3s;"
+             onmouseover="this.style.color='#00796b'; this.style.borderBottom='2px solid #00796b';"
+             onmouseout="this.style.color='#111'; this.style.borderBottom='2px solid transparent';">
+             What I Offer
+          </a>
+        </li>
+        <li>
+          <a href="course-details7.html"
+             style="text-decoration:none; color:#111; font-weight:600; font-size:16px; position:relative; padding-bottom:4px; transition:0.3s;"
+             onmouseover="this.style.color='#00796b'; this.style.borderBottom='2px solid #00796b';"
+             onmouseout="this.style.color='#111'; this.style.borderBottom='2px solid transparent';">
+             MD's Voice
+          </a>
+        </li>
+        <li>
+          <a href="contact.html"
+             style="text-decoration:none; color:#111; font-weight:600; font-size:16px; position:relative; padding-bottom:4px; transition:0.3s;"
+             onmouseover="this.style.color='#00796b'; this.style.borderBottom='2px solid #00796b';"
+             onmouseout="this.style.color='#111'; this.style.borderBottom='2px solid transparent';">
+             Contact Us
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Desktop Button -->
+    <div id="desktopBtn" style="flex:0 0 auto;">
+      <a href="book-consult.html"
+         style="background-color:#e5bd3a; color:#fff; font-weight:600; font-size:15px; text-decoration:none; padding:12px 28px; border-radius:50px; display:inline-flex; align-items:center; gap:8px; transition:0.3s;"
+         onmouseover="this.style.backgroundColor='#d4ab2f'; this.style.boxShadow='0 0 10px rgba(229,189,58,0.4)';"
+         onmouseout="this.style.backgroundColor='#e5bd3a'; this.style.boxShadow='none';">
+        <i class="fas fa-phone" style="font-size:15px; -webkit-transform: scaleX(-1); transform: scaleX(-1);"></i>
+        Book a Consult
+      </a>
+    </div>
+
+    <!-- Mobile Menu Toggle - Fixed positioning within flex container -->
+    <div id="menuToggle" style="display:none; flex:0 0 auto; background-color:#00796b; padding:10px 12px; border-radius:8px; cursor:pointer;" onclick="toggleMenu()">
+      <div style="display:flex; flex-direction:column; justify-content:space-between; width:24px; height:18px;">
+        <span style="display:block; height:3px; background:#fff; border-radius:3px;"></span>
+        <span style="display:block; height:3px; background:#fff; border-radius:3px;"></span>
+        <span style="display:block; height:3px; background:#fff; border-radius:3px;"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation -->
+  <div id="mobileNav"
+       style="display:none; flex-direction:column; background-color:#fff; box-shadow:0 4px 8px rgba(0,0,0,0.1); padding:15px 20px; text-align:center;">
+    <a href="about.html" style="display:block; color:#111; text-decoration:none; font-weight:600; padding:10px;">Who Am I</a>
+    <a href="course-grid.html" style="display:block; color:#111; text-decoration:none; font-weight:600; padding:10px;">What I Offer</a>
+    <a href="course-details7.html" style="display:block; color:#111; text-decoration:none; font-weight:600; padding:10px;">MD's Voice</a>
+    <a href="contact.html" style="display:block; color:#111; text-decoration:none; font-weight:600; padding:10px;">Contact Us</a>
+    <a href="book-consult.html"
+       style="display:inline-block; margin-top:10px; background-color:#e5bd3a; color:#fff; text-decoration:none; font-weight:600; padding:12px 24px; border-radius:50px;">Book a Consult</a>
+  </div>
+
+  <!-- Inline JS -->
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('mobileNav');
+      nav.style.display = (nav.style.display === 'flex') ? 'none' : 'flex';
+    }
+
+    function handleResize() {
+      const width = window.innerWidth;
+      const desktopNav = document.getElementById('desktopNav');
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileNav = document.getElementById('mobileNav');
+      const desktopBtn = document.getElementById('desktopBtn');
+      const logo = document.getElementById('logoImg');
+
+      if (width <= 480) {
+        desktopNav.style.display = 'none';
+        menuToggle.style.display = 'flex';
+        desktopBtn.style.display = 'none';
+        logo.style.height = '45px';
+      } else if (width <= 992) {
+        desktopNav.style.display = 'none';
+        menuToggle.style.display = 'flex';
+        desktopBtn.style.display = 'none';
+        logo.style.height = '60px';
+      } else {
+        desktopNav.style.display = 'block';
+        menuToggle.style.display = 'none';
+        mobileNav.style.display = 'none';
+        desktopBtn.style.display = 'block';
+        logo.style.height = '95px';
+      }
+    }
+
+    window.addEventListener('resize', handleResize);
+    window.addEventListener('load', handleResize);
+  </script>
+</header>
+
+        <!-- Course Grid Section -->
+        <section style="padding: 60px 20px; background-color: #f8f9fa; min-height: 100vh;">
+            <div class="container" style="max-width: 1400px; margin: 0 auto;">
+                
+                <!-- Page Title -->
+                <div class="wow fadeInUp" data-wow-delay="0.2s" style="text-align: center; margin-bottom: 40px;">
+                    <h1 style="font-size: 2rem; font-weight: 800; margin-bottom: 15px; font-family: 'Poppins', sans-serif; text-transform: uppercase; letter-spacing: 1px;"><span style="color: #e5bd3a;">EMPOWER YOUR</span> <span style="color: #00796b;">BUSINESS</span> <span style="color: #000;">JOURNEY</span></h1>
+                    <p style="font-size: 1.15rem; font-family: 'Poppins', sans-serif; line-height: 1.6;">Discover courses designed to help you <strong style="color: #00796b;">scale</strong>, <strong style="color: #e5bd3a;">lead</strong>, and <strong style="color: #000;">succeed</strong> in today's competitive market</p>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="wow fadeInUp" data-wow-delay="0.3s" style="max-width: 900px; margin: 0 auto 50px; position: relative;">
+                    <input type="text" id="searchInput" placeholder="Search courses by name or category..."
+                        style="width: 100%; padding: 18px 55px 18px 25px; border-radius: 50px; border: 2px solid #e0e0e0; background: #fff; font-size: 16px; font-family: 'Poppins', sans-serif; color: #333; transition: all 0.3s ease; outline: none; box-shadow: 0 4px 15px rgba(0,0,0,0.08);"
+                        onfocus="this.style.borderColor='#00796b'; this.style.boxShadow='0 4px 20px rgba(0,121,107,0.2)';"
+                        onblur="this.style.borderColor='#e0e0e0'; this.style.boxShadow='0 4px 15px rgba(0,0,0,0.08)';" />
+                    <i class="fas fa-search" style="position: absolute; right: 25px; top: 50%; transform: translateY(-50%); color: #00796b; font-size: 18px;"></i>
+                </div>
+
+                <!-- Course Count and View Toggle -->
+                <div class="wow fadeInUp" data-wow-delay="0.4s" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; flex-wrap: wrap; gap: 15px;">
+                    <div style="font-size: 1.1rem; color: #555;">
+                        Showing <strong id="courseCount" style="color: #00796b;">0</strong> Courses
+                    </div>
+                    <div style="display: flex; gap: 15px; align-items: center;">
+                        <button id="gridView3" onclick="setGridView(3)" 
+                            style="padding: 10px 20px; border: 2px solid #00796b; background: #00796b; color: #fff; border-radius: 8px; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">
+                            <i class="fas fa-th"></i> 3 Columns
+                        </button>
+                        <button id="gridView2" onclick="setGridView(2)" 
+                            style="padding: 10px 20px; border: 2px solid #00796b; background: transparent; color: #00796b; border-radius: 8px; cursor: pointer; font-weight: 600; transition: all 0.3s ease;">
+                            <i class="fas fa-th-large"></i> 2 Columns
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Course Container -->
+                <div id="courseContainer" class="course-grid-3"
+                    style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; font-family: 'Mulish', sans-serif;">
+                </div>
+            </div>
+        </section>
+
+        <!-- JavaScript for Course Display -->
+        <script>
+            const courses = [
+                { title: "Business Mastery Program", price: 14999, rating: 4.9, reviews: 127, category: "SME Owners", img: "assets/images/coachs/business-mastery.jpg", link: "course-details1.html", desc: "Complete Business Audit & Growth Strategy" },
+                { title: "CA Scale-Up Program", price: 11999, rating: 4.8, reviews: 89, category: "CA & CS", img: "assets/images/coachs/ca-scaleup.jpg", link: "course-details2.html", desc: "Client Acquisition & Practice Growth" },
+                { title: "Finance for Non-Finance", price: 11999, rating: 4.7, reviews: 156, category: "Entrepreneurs", img: "assets/images/coachs/finance-non-finance.jpg", link: "course-details3.html", desc: "Financial Clarity for Business Leaders" },
+                { title: "Restaurant Growth Course", price: 1799, rating: 4.9, reviews: 203, category: "Restaurant Owners", img: "assets/images/coachs/restaurant-growth.jpg", link: "course-details4.html", desc: "5-Hour Comprehensive Guide" },
+                { title: "Personalised Coaching 1-1 Consulting", price: "Contact", rating: 5.0, reviews: "1000+", category: "Business Leaders", img: "assets/images/coachs/personal-coaching.jpg", link: "course-details9.html", desc: "Tailored Business Strategy & Growth Solutions" }
+            ];
+
+            const container = document.getElementById("courseContainer");
+            const countDisplay = document.getElementById("courseCount");
+            const searchInput = document.getElementById("searchInput");
+
+            function renderCourses(data) {
+                container.innerHTML = "";
+                let delay = 0.5;
+                data.forEach(c => {
+                    const starDisplay = "★".repeat(Math.floor(c.rating)) + (c.rating % 1 >= 0.5 ? "☆" : "");
+                    const card = document.createElement("div");
+                    card.className = "course-card wow fadeInUp";
+                    card.setAttribute('data-wow-delay', delay + 's');
+                    card.innerHTML = `
+                        <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.08); transition: all 0.3s ease; height: 100%; display: flex; flex-direction: column;"
+                            onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 8px 30px rgba(0,121,107,0.15)';"
+                            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0,0,0,0.08)';">
+                            
+                            <div style="position: relative; overflow: hidden; height: 300px;">
+                                <img src="${c.img}" alt="${c.title}" 
+                                    style="width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease;"
+                                    onmouseover="this.style.transform='scale(1.1)';"
+                                    onmouseout="this.style.transform='scale(1)';">
+                                <div style="position: absolute; top: 15px; right: 15px; background: rgba(0,0,0,0.75); backdrop-filter: blur(10px); padding: 8px 14px; border-radius: 30px; display: flex; align-items: center; gap: 6px;">
+                                    <div style="color: #ffc107; font-size: 14px; letter-spacing: 1px;">${starDisplay}</div>
+                                    <span style="color: #fff; font-weight: 700; font-size: 15px;">${c.rating}</span>
+                                </div>
+                            </div>
+                            
+                            <div style="padding: 25px; flex: 1; display: flex; flex-direction: column;">
+                                <div style="background: #e5bd3a; padding: 8px 14px; border-radius: 20px; display: inline-block; margin-bottom: 15px; width: fit-content;">
+                                    <span style="font-size: 12px; color: #000; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px;">${c.category}</span>
+                                </div>
+                                
+                                <h3 style="font-size: 1.35rem; font-weight: 700; color: #111; margin-bottom: 12px; line-height: 1.3;">${c.title}</h3>
+                                
+                                <p style="font-size: 0.95rem; color: #666; line-height: 1.6; margin-bottom: 20px; flex: 1;">${c.desc}</p>
+                                
+                                <div style="margin-bottom: 20px;">
+                                    <div style="font-size: 1.8rem; font-weight: 800; color: #00796b;">${typeof c.price === 'number' ? '₹' + c.price.toLocaleString() : c.price}</div>
+                                </div>
+                                
+                                <a href="${c.link}" 
+                                    style="display: block; background: linear-gradient(135deg, #00796b, #009688); color: #fff; text-align: center; padding: 14px; border-radius: 10px; font-weight: 700; font-size: 1rem; text-decoration: none; transition: all 0.3s ease; box-shadow: 0 4px 12px rgba(0,121,107,0.2);"
+                                    onmouseover="this.style.background='#e5bd3a'; this.style.color='#fff'; this.style.boxShadow='0 6px 18px rgba(229,189,58,0.3)'; this.style.transform='translateY(-2px)';"
+                                    onmouseout="this.style.background='linear-gradient(135deg, #00796b, #009688)'; this.style.color='#fff'; this.style.boxShadow='0 4px 12px rgba(0,121,107,0.2)'; this.style.transform='translateY(0)';">
+                                    ${typeof c.price === 'number' ? 'Learn More →' : 'Know More'}
+                                </a>
+                            </div>
+                        </div>
+                    `;
+                    container.appendChild(card);
+                    delay += 0.1;
+                });
+                countDisplay.textContent = data.length;
+                
+                // Reinitialize WOW.js for dynamically added elements
+                if (typeof WOW !== 'undefined') {
+                    new WOW().init();
+                }
+            }
+
+            function filterCourses() {
+                let filtered = [...courses];
+                const query = searchInput.value.toLowerCase();
+
+                if (query) {
+                    filtered = filtered.filter(c => 
+                        c.title.toLowerCase().includes(query) || 
+                        c.category.toLowerCase().includes(query) ||
+                        c.desc.toLowerCase().includes(query)
+                    );
+                }
+
+                renderCourses(filtered);
+            }
+
+            function setGridView(columns) {
+                const btn3 = document.getElementById('gridView3');
+                const btn2 = document.getElementById('gridView2');
+                
+                if (columns === 3) {
+                    container.className = 'course-grid-3';
+                    container.style.gridTemplateColumns = 'repeat(3, 1fr)';
+                    btn3.style.background = '#00796b';
+                    btn3.style.color = '#fff';
+                    btn2.style.background = 'transparent';
+                    btn2.style.color = '#00796b';
+                } else {
+                    container.className = 'course-grid-2';
+                    container.style.gridTemplateColumns = 'repeat(2, 1fr)';
+                    btn2.style.background = '#00796b';
+                    btn2.style.color = '#fff';
+                    btn3.style.background = 'transparent';
+                    btn3.style.color = '#00796b';
+                }
+            }
+
+            searchInput.addEventListener("input", filterCourses);
+
+            renderCourses(courses);
+        </script>
+
+        <!-- Responsive CSS -->
+        <style>
+            @media (max-width: 1200px) {
+                .course-grid-3 {
+                    grid-template-columns: repeat(2, 1fr) !important;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .course-grid-3,
+                .course-grid-2 {
+                    grid-template-columns: 1fr !important;
+                }
+                
+                section[style*="padding: 60px"] {
+                    padding: 40px 15px !important;
+                }
+                
+                h1[style*="font-size: 2.5rem"] {
+                    font-size: 2rem !important;
+                }
+                
+                #gridView3,
+                #gridView2 {
+                    padding: 8px 14px !important;
+                    font-size: 14px !important;
+                }
+            }
+
+            @media (max-width: 480px) {
+                h1[style*="font-size: 2rem"] {
+                    font-size: 1.5rem !important;
+                }
+                
+                div[style*="height: 300px"] {
+                    height: 220px !important;
+                }
+            }
+        </style>
+        
+        <!-- Initialize WOW.js for animations -->
+        <script>
+            // WOW.js is already loaded from the main script files
+            document.addEventListener('DOMContentLoaded', function() {
+                if (typeof WOW !== 'undefined') {
+                    new WOW({
+                        boxClass: 'wow',
+                        animateClass: 'animated',
+                        offset: 0,
+                        mobile: true,
+                        live: true
+                    }).init();
+                }
+            });
+        </script>
+
+<!-- Footer Area Start -->
+<footer class="main-footer bg-blue text-white" style="padding: 30px 0 0;">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h5 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 20px; color: #fff; border-bottom: 2px solid #00796b; padding-bottom: 10px; display: inline-block;">About Us</h5>
+                    <p style="font-size: 0.95rem; line-height: 1.6; color: #fff; font-weight: 600; margin-bottom: 20px;">
+                        With 30+ years of experience, Malay Damania transforms businesses through proven coaching frameworks and strategic mentorship.
+                    </p>
+                    <div class="social-style-one" style="display: flex; gap: 10px; margin-top: 15px;">
+                        <a href="https://share.google/1nZn3MPaYewiEshYS" target="_blank" style="width: 36px; height: 36px; background: #00796b; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+                            <i class="fab fa-facebook-f" style="color: #fff; font-size: 14px;"></i>
+                        </a>
+                        <a href="https://amzn.in/d/7gKtIxF" target="_blank" style="width: 36px; height: 36px; background: #00796b; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+                            <i class="fab fa-amazon" style="color: #fff; font-size: 14px;"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/malay-damania?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" style="width: 36px; height: 36px; background: #00796b; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+                            <i class="fab fa-linkedin-in" style="color: #fff; font-size: 14px;"></i>
+                        </a>
+                        <a href="https://youtube.com/@malaydamania?si=WBpnzrxtbwO6tvW6" target="_blank" style="width: 36px; height: 36px; background: #00796b; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+                            <i class="fab fa-youtube" style="color: #fff; font-size: 14px;"></i>
+                        </a>
+                        <a href="https://www.instagram.com/malaydamania?igsh=MWoyYXJ3cXJwcHZ2eQ==" target="_blank" style="width: 36px; height: 36px; background: #00796b; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease;">
+                            <i class="fab fa-instagram" style="color: #fff; font-size: 14px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h5 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 20px; color: #fff; border-bottom: 2px solid #00796b; padding-bottom: 10px; display: inline-block;">Services</h5>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 10px;">
+                            <a href="course-grid.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                CA Scale-Up Program
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="course-grid.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Business Mastery
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="course-grid.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Finance for Non-Finance
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="course-grid.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Speaking Engagements
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="course-grid.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Business Consulting
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h5 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 20px; color: #fff; border-bottom: 2px solid #00796b; padding-bottom: 10px; display: inline-block;">Resources</h5>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 10px;">
+                            <a href="book-consult.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Business Champ Book
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="book-consult.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Business Veda Podcast
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="book-consult.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                Voice of Books
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="about.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                About Malay
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 10px;">
+                            <a href="faqs.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.95rem; transition: all 0.3s ease; display: flex; align-items: center;">
+                                <i class="fas fa-chevron-right" style="font-size: 10px; margin-right: 8px; color: #00796b;"></i>
+                                FAQs
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-4">
+                <div class="footer-widget">
+                    <h5 style="font-size: 1.2rem; font-weight: 600; margin-bottom: 20px; color: #fff; border-bottom: 2px solid #00796b; padding-bottom: 10px; display: inline-block;">Contact</h5>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 12px; display: flex; align-items: start;">
+                            <i class="fas fa-map-marker-alt" style="color: #00796b; font-size: 14px; margin-right: 10px; margin-top: 3px;"></i>
+                            <span style="color: #fff; font-weight: 600; font-size: 0.9rem; line-height: 1.5;">
+                                D-8 Kalpana, Tilak Nagar, Mumbai - 400004
+                            </span>
+                        </li>
+                        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                            <i class="far fa-envelope" style="color: #00796b; font-size: 14px; margin-right: 10px;"></i>
+                            <a href="mailto:connect@malaydamania.co" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">
+                                connect@malaydamania.co
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                            <i class="fas fa-phone" style="color: #00796b; font-size: 14px; margin-right: 10px;"></i>
+                            <a href="tel:+919967778484" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">
+                                +91 996777 8484
+                            </a>
+                        </li>
+                        <li style="margin-bottom: 12px; display: flex; align-items: center;">
+                            <i class="fab fa-whatsapp" style="color: #00796b; font-size: 14px; margin-right: 10px;"></i>
+                            <span style="color: #fff; font-weight: 600; font-size: 0.9rem;">WhatsApp Available</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="copyright-area bg-dark-blue rel" style="margin-top: 20px; padding: 15px 0;">
+        <div class="container">
+            <div class="copyright-inner" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+                <p style="margin: 0; font-size: 0.9rem; color: #fff; font-weight: 600;">
+                    © 2024 <a href="index.html" style="color: #00796b; text-decoration: none; font-weight: 600;">Malay Damania</a>. All rights reserved.
+                </p>
+                <ul class="footer-menu" style="list-style: none; display: flex; gap: 15px; margin: 0; padding: 0;">
+                    <li><a href="terms-and-conditions.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">Terms and Conditions</a></li>
+                    <li><a href="sitemap.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">Sitemap</a></li>
+                    <li><a href="faqs.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">FAQs</a></li>
+                    <li><a href="book-consult.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">Contact</a></li>
+                    <li><a href="privacy.html" style="color: #fff; font-weight: 600; text-decoration: none; font-size: 0.9rem; transition: all 0.3s ease;">Privacy</a></li>
+                </ul>
+            </div>
+        </div>
+        <button class="scroll-top scroll-to-target" data-target="html"><span class="fas fa-angle-double-up"></span></button>
+    </div>
+</footer>
+
+<style>
+    .footer-widget a:hover {
+        color: #fff !important;
+        padding-left: 5px;
+    }
+    
+    .social-style-one a:hover {
+        background: #006d5f !important;
+        transform: translateY(-3px);
+    }
+    
+    @media (max-width: 991.98px) {
+        .main-footer {
+            padding: 40px 0 0 !important;
+        }
+        .footer-widget {
+            margin-bottom: 20px;
+        }
+    }
+    
+    @media (max-width: 767.98px) {
+        .main-footer {
+            padding: 30px 0 0 !important;
+        }
+        .copyright-inner {
+            flex-direction: column !important;
+            text-align: center;
+            gap: 15px;
+        }
+        .footer-menu {
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+    }
+</style>
+<!-- Footer Area End -->
+
+    </div>
+    <!--End pagewrapper-->
+
+    <!--====== Jquery ======-->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <!--====== Bootstrap ======-->
+    <script src="assets/js/bootstrap.min.js"></script>
+    <!--====== Appear Js ======-->
+    <script src="assets/js/appear.min.js"></script>
+    <!--====== Slick ======-->
+    <script src="assets/js/slick.min.js"></script>
+    <!--====== jQuery UI ======-->
+    <script src="assets/js/jquery-ui.min.js"></script>
+    <!--====== Isotope ======-->
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <!--====== Circle Progress bar ======-->
+    <script src="assets/js/circle-progress.min.js"></script>
+    <!--====== Images Loader ======-->
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <!--====== Nice Select ======-->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!--====== Magnific Popup ======-->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!--  WOW Animation -->
+    <script src="assets/js/wow.min.js"></script>
+    <!-- Custom script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
